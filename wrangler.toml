@@ -1,0 +1,16 @@
+name = "rebu-server"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[[durable_objects.bindings]]
+name = "ROOM"
+class_name = "Room"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room"]
+
+[vars]
+# Opsional. Kosongkan kalau klien dibuka dari file/APK (Origin-nya "null").
+# Kalau game dihosting di web, isi mis. "https://rebu.pages.dev"
+ALLOWED_ORIGINS = ""
